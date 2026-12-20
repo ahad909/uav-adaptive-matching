@@ -1,0 +1,17 @@
+{
+  "seed": 867,
+  "angles_deg": [0, 45, 90],
+  "levels": {
+    "mild":     {"kernel": 5,  "brightness": 0.8, "sigma": 5},
+    "moderate": {"kernel": 11, "brightness": 0.5, "sigma": 15},
+    "severe":   {"kernel": 21, "brightness": 0.3, "sigma": 30}
+  },
+  "enhancements": {
+    "clahe_clip": 2.0,
+    "clahe_grid": 8,
+    "gamma": 0.6,
+    "unsharp_sigma": 1.2,
+    "unsharp_amount": 1.0,
+    "denoise_sigma": 1.0
+  }
+}

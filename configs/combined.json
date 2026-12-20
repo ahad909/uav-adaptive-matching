@@ -1,0 +1,8 @@
+{
+  "estimator": "magsac",
+  "profile": "count",
+  "stop": 0.6,
+  "accept": 0.45,
+  "budget": 5,
+  "adaptive_filters": true
+}

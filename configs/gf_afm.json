@@ -1,0 +1,56 @@
+{
+  "policy": {
+    "weights": [
+      0.2,
+      0.1,
+      0.55,
+      0.15
+    ],
+    "threshold": 0.6,
+    "retries": 2,
+    "count_scale": 20.0,
+    "area_scale": 0.08,
+    "residual_scale": 1.0,
+    "dark": 75.0,
+    "noisy": 10.0,
+    "flat": 30.0,
+    "soft": 100.0
+  },
+  "enhancements": {
+    "clahe_clip": 2.0,
+    "clahe_grid": 8,
+    "gamma": 0.6,
+    "unsharp_sigma": 1.2,
+    "unsharp_amount": 1.0,
+    "denoise_sigma": 1.0
+  },
+  "seed": 867,
+  "methods": [
+    "sift",
+    "low_contrast",
+    "clahe",
+    "gamma",
+    "sharpen",
+    "denoise"
+  ],
+  "standard": {
+    "features": 3000,
+    "ratio": 0.75,
+    "ransac_px": 3.0,
+    "iterations": 5000,
+    "confidence": 0.995,
+    "min_inliers": 8,
+    "min_hull": 0.005,
+    "sift_contrast": 0.04
+  },
+  "low": {
+    "features": 3000,
+    "ratio": 0.75,
+    "ransac_px": 3.0,
+    "iterations": 5000,
+    "confidence": 0.995,
+    "min_inliers": 8,
+    "min_hull": 0.005,
+    "sift_contrast": 0.01
+  }
+}
