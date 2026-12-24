@@ -1,7 +1,7 @@
 # Quality-Aware Adaptive Feature Matching for Robust UAV Image Registration
 
 CS867 Computer Vision · NUST SEECS  
-Muhammad Hassan, Abdul Ahad and Zuhair Hassan
+Abdul Ahad
 
 GF-AFM estimates a homography from a sensed UAV image to a reference image. It starts with strong SIFT features. When geometric support is weak, it matches more descriptors and tries enhancements selected from the image's brightness, contrast, sharpness and noise. It returns a matrix or explicitly rejects the alignment.
 
