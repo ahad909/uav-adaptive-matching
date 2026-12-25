@@ -5,7 +5,7 @@ Abdul Ahad
 
 GF-AFM estimates a homography from a sensed UAV image to a reference image. It starts with strong SIFT features. When geometric support is weak, it matches more descriptors and tries enhancements selected from the image's brightness, contrast, sharpness and noise. It returns a matrix or explicitly rejects the alignment.
 
-The repository contains the Python source, frozen settings, tests and experiment instructions. The accompanying course ZIP contains the demonstration images, measured results, report and slides. See the [method](docs/method.md), [evaluation protocol](docs/protocol.md) and [literature review](docs/literature.md).
+The repository contains the Python source, frozen settings, tests and experiment instructions. The accompanying course ZIP contains the demonstration images, measured results, report and slides. Read the [report](docs/final_report.md). See also the [method](docs/method.md), [evaluation protocol](docs/protocol.md) and [literature review](docs/literature.md).
 
 ## Quick start
 
