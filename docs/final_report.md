@@ -26,25 +26,7 @@ The estimator receives two RGB images and frozen settings. It maps the sensed im
 
 ### Flowchart
 
-```mermaid
-flowchart TD
-    A[Sensed image and reference image] --> B[Measure brightness, contrast, sharpness and noise<br/>This sets the filter order only]
-    B --> C[Detect SIFT once in each image<br/>Contrast threshold 0.01, at most 3,000 keypoints]
-    C --> S1[Stage 1: match strong keypoints, ratio 0.75<br/>Fit H with MAGSAC and check geometry]
-    S1 --> D1{Valid geometry and n at least 30?}
-    D1 -->|Yes| OK[Accept H and stop early]
-    D1 -->|No| S2[Stage 2: match all keypoints, ratio 0.80<br/>Merge matches, fit H again, check geometry]
-    S2 --> D2{Valid geometry and n at least 30?}
-    D2 -->|Yes| OK
-    D2 -->|No| S3[Stages 3 to 5: filter the original sensed image<br/>Next of gamma, CLAHE, sharpening, denoising]
-    S3 --> M[Match at ratio 0.80, merge with earlier matches<br/>Remove conflicts, fit H again, check geometry]
-    M --> D3{Valid geometry and n at least 30?}
-    D3 -->|Yes| OK
-    D3 -->|No, stage left| S3
-    D3 -->|No, five stages done| D4{Best valid fit has n at least 17?}
-    D4 -->|Yes| BEST[Accept the best fit]
-    D4 -->|No| R[Reject: return no matrix]
-```
+![Flowchart of GF-AFM: up to five stages, each followed by the same test](../results/figures/flowchart.png)
 
 Here *n* is the number of distinct inliers. The check runs after every stage, so an input uses only as many stages as it needs. No ground truth enters the flowchart.
 
